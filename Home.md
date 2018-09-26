@@ -2,7 +2,7 @@ Welcome to the springboot-barebones wiki!
 
 Assumes a MySQL database with user: huser and password: hpassword
 
-Run the following script to set up Table:
+Run the following script to set up Database and Table:
 
 `CREATE DATABASE BareBones;`
 
